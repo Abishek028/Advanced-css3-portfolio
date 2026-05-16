@@ -1,0 +1,34 @@
+# Advanced CSS3 & Responsive Portfolio
+
+This project is a modern responsive portfolio website built using advanced CSS3 techniques and responsive web design principles.
+
+## Features
+- Responsive layout using CSS Grid and Flexbox
+- Mobile-first design architecture
+- Adaptive layouts for mobile, tablet, and desktop screens
+- Custom CSS variables for consistent theming
+- Dynamic light and dark mode support
+- Smooth transitions and hover effects
+- Modern typography and spacing system
+- Reusable and scalable CSS structure
+- Optimized responsiveness across all devices
+- Pixel-perfect UI design implementation
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## CSS Concepts Implemented
+- CSS Grid Layout
+- Flexbox Alignment
+- Media Queries
+- CSS Variables
+- Responsive Units
+- Transitions & Animations
+
+## Outcome
+The project demonstrates advanced frontend styling techniques by creating a fully responsive, visually appealing, and user-friendly portfolio website optimized for all screen sizes.
+
+## Author
+Abishek S
